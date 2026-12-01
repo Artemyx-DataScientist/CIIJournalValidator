@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-10-26T20:30:31.2741064+03:00",
+  "updatedAt": "2026-12-01T12:06:52+03:00",
   "keys": [
     {
       "kid": "root",
@@ -13,6 +13,12 @@
       "public_key_base64": "XPCa4lmMEkF_DjzpSKrbtQF-rC_VbuMAuZPaHDq2iW8=",
       "status": "active",
       "description": "Pilot demo key (pilot-98f4949d6d4e)"
+    },
+    {
+      "kid": "pat-working-70131cea24f2",
+      "public_key_base64": "1rflGpfYyVMn4DFf9Vaydp9TZALG9mpUewyWRcjTuVw=",
+      "status": "active",
+      "description": "Рабочий ключ ООО «ПАТ Интеграция»"
     }
   ]
 }
